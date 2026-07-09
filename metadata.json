@@ -1,0 +1,6 @@
+{
+  "name": "Ceyvana Premium Spices",
+  "description": "A luxury, interactive digital product portfolio application for CEYVANA Premium Ceylon Spices, featuring responsive design, offline-first local storage, exportable PDFs, automated QR/Barcodes, and an AI-powered Spice Sommelier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
